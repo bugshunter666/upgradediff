@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "upgradediff"
-version = "0.1.0"
+version = "0.1.1"
 description = "Compare two deployed implementations of a proxy: which functions an upgrade removes, and whether the proxy actually points at the new code."
 readme = "README.md"
 requires-python = ">=3.9"
